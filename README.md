@@ -1,23 +1,124 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Surendar.V
-===================================================================================================================================
+<!-- ===================== HEADER ===================== -->
+<div align="center">
 
-Tech Enthusiast
----------------
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Surendar%20V&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=3rd%20Year%20CSE%20Student%20%7C%20Cloud%20Enthusiast%20%7C%20Tech%20Explorer&descSize=18&descAlignY=60" width="100%" />
 
-An aspiring Engineering student with a creative and growth-oriented mindset| Intrested in Data Analysis, AI/ML, Big Data| Building strong technical and problem-solving skills through projects and exploration.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Hi+there!+%F0%9F%91%8B+I'm+Surendar;3rd+Year+Computer+Science+Student+%F0%9F%8E%93;Cloud+Computing+Enthusiast+%E2%98%81%EF%B8%8F;Always+learning+new+technologies+%F0%9F%9A%80;Python+%7C+SQL+%7C+Git+%7C+GitHub+%F0%9F%92%BB" alt="Typing SVG" />
 
-* ✉️  You can contact me at [surendar834@gmail.com](mailto:surendar834@gmail.com)
-* 🧠  I'm currently learning Node.js
+<br/>
 
+<img src="https://komarev.com/ghpvc/?username=Surendar-v-cse&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/Surendar-v-cse?label=Followers&style=for-the-badge&logo=github&color=2c5364" alt="Followers" />
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+```python
+class Surendar:
+    def __init__(self):
+        self.role      = "3rd Year CSE Student 🎓"
+        self.interests = ["Cloud Computing ☁️", "New Technologies 🚀", "Data Analysis 📊", "AI/ML 🤖", "Big Data 🗄️"]
+        self.learning  = ["Node.js", "Cloud Platforms", "Whatever's new & exciting!"]
+        self.os        = ["Windows 🪟 (daily)", "Ubuntu 🐧 (sometimes)"]
+        self.mindset   = "Curious, creative and always growing 🌱"
+
+    def say_hi(self):
+        print("Let's build something cool together! 🔥")
+```
+
+- 🎓 I'm a **3rd year Computer Science Engineering** student
+- ☁️ Deeply interested in **Cloud Computing**
+- 🔭 I love exploring **new technologies**, and learning them is what keeps me going
+- 🧠 Currently learning **Node.js**
+- 💡 Building strong technical and problem-solving skills through projects and exploration
+- ✉️ Reach me at **[surendar834@gmail.com](mailto:surendar834@gmail.com)**
+
+---
+
+## 🛠️ Tech Stack
+
+### 💪 What I Know
 <p align="left">
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" alt="Git" title="Git" width="36" height="36" /></a><a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" alt="Python" title="Python" width="36" height="36" /></a><a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" alt="TypeScript" title="TypeScript" width="36" height="36" /></a><a href="https://www.oracle.com/java/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg" alt="Java" title="Java" width="36" height="36" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" title="VS Code" width="36" height="36" /></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" alt="React" title="React" width="36" height="36" /></a><a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" alt="NodeJS" title="NodeJS" width="36" height="36" /></a><a href="https://cloud.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/googlecloud-colored.svg" alt="Google Cloud" title="Google Cloud" width="36" height="36" /></a><a href="https://huggingface.co/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/huggingface-colored-dark.svg" alt="Hugging Face" title="Hugging Face" width="36" height="36" /></a>
+  <img src="https://skillicons.dev/icons?i=py,mysql,git,github&theme=dark" alt="Python, SQL, Git, GitHub" />
 </p>
 
-### Socials
+### 🌱 What I'm Learning / Exploring
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,aws,gcp,azure,docker&theme=dark" alt="Node.js and Cloud" />
+</p>
 
-<p align="left"> <a href="https://www.github.com/Surendar-v-cse" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a> <a href="https://www.linkedin.com/in/surendar-v0/" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="LinkedIn" title="LinkedIn" /> </picture> </a></p>
-### Badges
+### 🖥️ My Environment
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=windows,ubuntu,linux,vscode,bash&theme=dark" alt="Windows, Ubuntu, VS Code" />
+</p>
 
-<b>Top Repositories</b>
+---
 
-<div width="100%" align="center"><a href="https://github.com/Surendar-v-cse/DSA MONKEY" align="left"><img align="left" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=Surendar-v-cse&repo=DSA MONKEY&title_color=ffffff&text_color=000000&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" /></a></div><br /><br /><br /><br /><br /><br /><br />
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Surendar-v-cse&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Surendar-v-cse&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com/?user=Surendar-v-cse&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+</div>
+
+---
+
+## 📌 Featured Project
+
+<div align="center">
+
+<a href="https://github.com/Surendar-v-cse/DSA%20MONKEY">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Surendar-v-cse&repo=DSA%20MONKEY&theme=tokyonight&hide_border=true" alt="DSA MONKEY" />
+</a>
+
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Surendar-v-cse/Surendar-v-cse/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Surendar-v-cse/Surendar-v-cse/output/github-snake.svg" />
+    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Surendar-v-cse/Surendar-v-cse/output/github-snake-dark.svg" />
+  </picture>
+</div>
+
+---
+
+## 🎯 Currently Working Towards
+
+| 🎯 Goal | 📈 Progress |
+|---|---|
+| Master Python & SQL | ![](https://geps.dev/progress/75) |
+| Learn Node.js | ![](https://geps.dev/progress/35) |
+| Explore Cloud Computing (AWS / GCP / Azure) | ![](https://geps.dev/progress/25) |
+| Practice DSA | ![](https://geps.dev/progress/50) |
+
+---
+
+## 🌐 Let's Connect
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/surendar-v0/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:surendar834@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+<a href="https://github.com/Surendar-v-cse"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1500&color=94A3B8&center=true&vCenter=true&width=600&lines=Keep+learning.+Keep+building.+Keep+shipping.+%F0%9F%9A%80" alt="Footer line" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" />
+
+</div>
