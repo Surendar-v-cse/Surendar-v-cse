@@ -32,7 +32,6 @@ class Surendar:
 - 🎓 I'm a **3rd year Computer Science Engineering** student
 - ☁️ Deeply interested in **Cloud Computing**
 - 🔭 I love exploring **new technologies**, and learning them is what keeps me going
-- 🧠 Currently learning **Node.js**
 - 💡 Building strong technical and problem-solving skills through projects and exploration
 - ✉️ Reach me at **[surendar834@gmail.com](mailto:surendar834@gmail.com)**
 
