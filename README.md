@@ -14,14 +14,14 @@
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
 ```python
 class Surendar:
     def __init__(self):
         self.role      = "3rd Year CSE Student 🎓"
         self.interests = ["Cloud Computing ☁️", "New Technologies 🚀", "Data Analysis 📊", "AI/ML 🤖", "Big Data 🗄️"]
-        self.learning  = ["Node.js", "Cloud Platforms", "Whatever's new & exciting!"]
+        self.learning  = ["Cloud Platforms", "Whatever's new & exciting!"]
         self.os        = ["Windows 🪟 (daily)", "Ubuntu 🐧 (sometimes)"]
         self.mindset   = "Curious, creative and always growing 🌱"
 
@@ -29,34 +29,34 @@ class Surendar:
         print("Let's build something cool together! 🔥")
 ```
 
-- 🎓 I'm a **3rd year Computer Science Engineering** student
-- ☁️ Deeply interested in **Cloud Computing**
-- 🔭 I love exploring **new technologies**, and learning them is what keeps me going
-- 💡 Building strong technical and problem-solving skills through projects and exploration
-- ✉️ Reach me at **[surendar834@gmail.com](mailto:surendar834@gmail.com)**
+- I'm a **3rd year Computer Science Engineering** student
+- Deeply interested in **Cloud Computing**
+- I love exploring **new technologies**, and learning them is what keeps me going
+- Building strong technical and problem-solving skills through projects and exploration
+- Reach me at **[surendar834@gmail.com](mailto:surendar834@gmail.com)**
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
-### 💪 What I Know
+### What I Know
 <p align="left">
   <img src="https://skillicons.dev/icons?i=py,mysql,git,github&theme=dark" alt="Python, SQL, Git, GitHub" />
 </p>
 
-### 🌱 What I'm Learning / Exploring
+### What I'm Learning / Exploring
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,aws,gcp,azure,docker&theme=dark" alt="Node.js and Cloud" />
+  <img src="https://skillicons.dev/icons?i=aws,gcp,azure,docker&theme=dark" alt="Node.js and Cloud" />
 </p>
 
-### 🖥️ My Environment
+### My Environment
 <p align="left">
   <img src="https://skillicons.dev/icons?i=windows,ubuntu,linux,vscode,bash&theme=dark" alt="Windows, Ubuntu, VS Code" />
 </p>
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <div align="center">
 
@@ -71,7 +71,7 @@ class Surendar:
 
 ---
 
-## 📌 Featured Project
+##  Featured Project
 
 <div align="center">
 
@@ -83,7 +83,7 @@ class Surendar:
 
 ---
 
-## 🐍 Contribution Snake
+## Contribution Snake
 
 <div align="center">
   <picture>
@@ -95,9 +95,9 @@ class Surendar:
 
 ---
 
-## 🎯 Currently Working Towards
+## Currently Working Towards
 
-| 🎯 Goal | 📈 Progress |
+| Goal | Progress |
 |---|---|
 | Master Python & SQL | ![](https://geps.dev/progress/75?dangerColor=f97316&warningColor=fb923c&successColor=facc15) |
 | Learn Node.js | ![](https://geps.dev/progress/35?dangerColor=f97316&warningColor=fb923c&successColor=facc15) |
@@ -106,7 +106,7 @@ class Surendar:
 
 ---
 
-## 🌐 Let's Connect
+## Let's Connect
 
 <div align="center">
 
