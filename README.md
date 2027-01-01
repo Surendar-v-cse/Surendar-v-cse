@@ -3,7 +3,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff512f,50:f09819,100:ffd200&height=230&section=header&text=Surendar%20V&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=3rd%20Year%20CSE%20Student%20%7C%20Cloud%20Enthusiast%20%7C%20Tech%20Explorer&descSize=18&descAlignY=60" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF8C00&center=true&vCenter=true&width=700&lines=Hi+there!+%F0%9F%91%8B+I'm+Surendar;3rd+Year+Computer+Science+Student+%F0%9F%8E%93;Cloud+Computing+Enthusiast+%E2%98%81%EF%B8%8F;Always+learning+new+technologies+%F0%9F%9A%80;Python+%7C+SQL+%7C+Git+%7C+GitHub+%F0%9F%92%BB" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF8C00&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+Surendar;3rd+Year+Computer+Science+Student;Cloud+Computing+Enthusiast;Always+learning+new+technologies;Python+%7C+SQL+%7C+Git+%7C+GitHub" alt="Typing SVG" />
 
 <br/>
 
@@ -19,14 +19,14 @@
 ```python
 class Surendar:
     def __init__(self):
-        self.role      = "3rd Year CSE Student 🎓"
-        self.interests = ["Cloud Computing ☁️", "New Technologies 🚀", "Data Analysis 📊", "AI/ML 🤖", "Big Data 🗄️"]
-        self.learning  = ["Cloud Platforms", "Whatever's new & exciting!"]
-        self.os        = ["Windows 🪟 (daily)", "Ubuntu 🐧 (sometimes)"]
-        self.mindset   = "Curious, creative and always growing 🌱"
+        self.role      = "3rd Year CSE Student"
+        self.interests = ["Cloud Computing", "New Technologies", "Data Analysis", "AI/ML", "Big Data"]
+        self.learning  = ["Cloud Platforms", "Whatever's new and exciting"]
+        self.os        = ["Windows (daily)", "Ubuntu (sometimes)"]
+        self.mindset   = "Curious, creative and always growing"
 
     def say_hi(self):
-        print("Let's build something cool together! 🔥")
+        print("Let's build something cool together!")
 ```
 
 - I'm a **3rd year Computer Science Engineering** student
@@ -46,12 +46,12 @@ class Surendar:
 
 ### What I'm Learning / Exploring
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=aws,gcp,azure,docker&theme=dark" alt="Node.js and Cloud" />
+  <img src="https://skillicons.dev/icons?i=aws,gcp,azure,docker&theme=dark" alt="AWS, Google Cloud, Azure, Docker" />
 </p>
 
 ### My Environment
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=windows,ubuntu,linux,vscode,bash&theme=dark" alt="Windows, Ubuntu, VS Code" />
+  <img src="https://skillicons.dev/icons?i=windows,ubuntu,linux,vscode,bash&theme=dark" alt="Windows, Ubuntu, Linux, VS Code, Bash" />
 </p>
 
 ---
@@ -60,10 +60,10 @@ class Surendar:
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Surendar-v-cse&show_icons=true&title_color=FF8C00&text_color=FDE68A&icon_color=F97316&bg_color=1c1210&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Surendar-v-cse&layout=compact&title_color=FF8C00&text_color=FDE68A&icon_color=F97316&bg_color=1c1210&hide_border=true" alt="Top languages" />
+<img width="48%" src="https://raw.githubusercontent.com/Surendar-v-cse/Surendar-v-cse/output/stats.svg" alt="GitHub stats" />
+<img width="48%" src="https://raw.githubusercontent.com/Surendar-v-cse/Surendar-v-cse/output/languages.svg" alt="Top languages" />
 
-<br/>
+<br/><br/>
 
 <img src="https://streak-stats.demolab.com/?user=Surendar-v-cse&background=1c1210&ring=F97316&fire=FACC15&currStreakNum=FDE68A&currStreakLabel=FDBA74&sideNums=FDE68A&sideLabels=FDBA74&dates=FDBA74&hide_border=true" alt="GitHub streak" />
 
@@ -71,12 +71,12 @@ class Surendar:
 
 ---
 
-##  Featured Project
+## Featured Project
 
 <div align="center">
 
-<a href="https://github.com/Surendar-v-cse/DSA%20MONKEY">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Surendar-v-cse&repo=DSA%20MONKEY&title_color=FF8C00&text_color=FDE68A&icon_color=F97316&bg_color=1c1210&hide_border=true" alt="DSA MONKEY" />
+<a href="https://github.com/Surendar-v-cse/DSA-MONKEY">
+  <img src="https://raw.githubusercontent.com/Surendar-v-cse/Surendar-v-cse/output/featured.svg" alt="DSA MONKEY" />
 </a>
 
 </div>
@@ -116,7 +116,7 @@ class Surendar:
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1500&color=FDBA74&center=true&vCenter=true&width=600&lines=Keep+learning.+Keep+building.+Keep+shipping.+%F0%9F%9A%80" alt="Footer line" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1500&color=FDBA74&center=true&vCenter=true&width=600&lines=Keep+learning.+Keep+building.+Keep+shipping." alt="Footer line" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffd200,50:f09819,100:ff512f&height=120&section=footer" width="100%" />
 
